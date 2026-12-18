@@ -1,0 +1,6 @@
+libqtermwidget-dev_2.1.0-1+bee3_amd64.deb libdevel optional
+libqtermwidget6-2-dbgsym_2.1.0-1+bee3_amd64.deb debug optional automatic=yes
+libqtermwidget6-2_2.1.0-1+bee3_amd64.deb libs optional
+qtermwidget-data_2.1.0-1+bee3_all.deb libs optional
+qtermwidget_2.1.0-1+bee2_amd64.buildinfo libs optional
+qtermwidget_2.1.0-1+bee3_amd64.buildinfo libs optional

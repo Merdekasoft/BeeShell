@@ -1,0 +1,9 @@
+#!/bin/sh
+set -e
+
+# Daftarkan font MesloLGS NF yang dibawa paket supaya glyph powerline langsung tersedia.
+if command -v fc-cache >/dev/null 2>&1; then
+    fc-cache -f /usr/share/fonts/truetype/beeterm >/dev/null 2>&1 || true
+fi
+
+exit 0

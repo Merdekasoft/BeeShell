@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=BeeShell
+GenericName=Terminal Emulator
+Comment=Qt6 terminal dengan prompt powerline OpenCode
+Exec=beeshell
+Icon=beeshell
+Terminal=false
+TryExec=/usr/bin/beeshell
+Categories=System;TerminalEmulator;
+Keywords=terminal;zsh;powerline;
+StartupWMClass=beeshell

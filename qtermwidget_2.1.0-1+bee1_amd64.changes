@@ -1,0 +1,37 @@
+Format: 1.8
+Date: Sun, 29 Nov 2026 17:15:00 +0700
+Source: qtermwidget
+Binary: libqtermwidget-dev libqtermwidget6-2 libqtermwidget6-2-dbgsym qtermwidget-data
+Architecture: amd64 all
+Version: 2.1.0-1+bee1
+Distribution: unstable
+Urgency: medium
+Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
+Changed-By: lia <lia@local>
+Description:
+ libqtermwidget-dev - Terminal emulator widget for Qt 6 (development files)
+ libqtermwidget6-2 - Terminal emulator widget for Qt 6 (shared libraries)
+ qtermwidget-data - Terminal emulator widget for Qt 6 (data files)
+Changes:
+ qtermwidget (2.1.0-1+bee1) unstable; urgency=medium
+ .
+   * Backport upstream parsing of ECMA-48 control strings (DCS, APC, PM, SOS)
+     so terminal capability queries are consumed instead of printed as text.
+Checksums-Sha1:
+ b158aa9c2d469acfc7507f5abc333701de7a3a3a 32424 libqtermwidget-dev_2.1.0-1+bee1_amd64.deb
+ 91d20f8e559d0b9a27129da0835d783c48f1855a 4743552 libqtermwidget6-2-dbgsym_2.1.0-1+bee1_amd64.deb
+ 4d3ae8886ea9be17fa20f0eff2095ce36fb4911d 193824 libqtermwidget6-2_2.1.0-1+bee1_amd64.deb
+ 7edc3370c6bd20b72e3ea854d47e13f0110e6e8e 41408 qtermwidget-data_2.1.0-1+bee1_all.deb
+ 117f1aab77172893ab9c2c2cfa008210b2819beb 12642 qtermwidget_2.1.0-1+bee1_amd64.buildinfo
+Checksums-Sha256:
+ ddfcc42f3e80e92ae2513a2e69d2b5432f94230e6820228c7e873601e72ff898 32424 libqtermwidget-dev_2.1.0-1+bee1_amd64.deb
+ b3a0f51f241343d7bba1c243df2a29ff48c3b9ae7e11fb8770464e1d744ff238 4743552 libqtermwidget6-2-dbgsym_2.1.0-1+bee1_amd64.deb
+ e9c9c67ca4a7e4c16cfd2c39ae578cdec544d7fac2711fa39f9015b69d220ca8 193824 libqtermwidget6-2_2.1.0-1+bee1_amd64.deb
+ dbe90e6eb8096a4591139998e0e21c2038f60821673f4ae8daf621c64e2065ed 41408 qtermwidget-data_2.1.0-1+bee1_all.deb
+ 6ab57c49084cb8f5bdbed204aa0b584208e0c44a721be8239e9d02d5b2c5ebd7 12642 qtermwidget_2.1.0-1+bee1_amd64.buildinfo
+Files:
+ adfaa9814bae19fda619c13b5619bc63 32424 libdevel optional libqtermwidget-dev_2.1.0-1+bee1_amd64.deb
+ 53bf97ffd7512b3c83e38ca9878eb919 4743552 debug optional libqtermwidget6-2-dbgsym_2.1.0-1+bee1_amd64.deb
+ f0f1733706b9e1a571d1078e23cc7873 193824 libs optional libqtermwidget6-2_2.1.0-1+bee1_amd64.deb
+ 9064ff44eed7a2afa4f1474e6ed64468 41408 libs optional qtermwidget-data_2.1.0-1+bee1_all.deb
+ 04cc89bfd02e22d4b3b71db923e7de37 12642 libs optional qtermwidget_2.1.0-1+bee1_amd64.buildinfo

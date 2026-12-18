@@ -1,0 +1,7 @@
+ed22d26d64ab95cba17a2c8124a8e480  usr/bin/beeterm
+af2e957601f3b86f8833ece14e6f6b69  usr/share/applications/beeterm.desktop
+0dea796b400d32b1b466c270e89ddb26  usr/share/beeterm/bee-prompt.zsh
+cc73255cd6008bafbeac757ae208e0c2  usr/share/beeterm/palettes.conf
+82abbecff325f9268c53253734700fd9  usr/share/fonts/truetype/beeterm/MesloLGS NF Bold.ttf
+34b2c7ea03d4522f17c030942240c6e6  usr/share/fonts/truetype/beeterm/MesloLGS NF Regular.ttf
+82b14c39582e8c3cc1242458cd1af51f  usr/share/icons/hicolor/scalable/apps/beeterm.svg

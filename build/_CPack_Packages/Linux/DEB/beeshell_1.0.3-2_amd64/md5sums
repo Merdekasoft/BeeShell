@@ -1,0 +1,8 @@
+c23367f05f38aefbc62bd143f3c3d616  usr/bin/beeshell
+e695e3ec66a6eb9988873db23a4036fa  usr/share/applications/beeshell.desktop
+743e68dc5739dbd6e3a766d354127ba0  usr/share/beeshell/bee-prompt.zsh
+6d04825e5fab0c3a1e7c6bdfc926ee97  usr/share/beeshell/palettes.conf
+004eac7e8a604bc67ff92727d8754e55  usr/share/beeshell/zshrc
+82abbecff325f9268c53253734700fd9  usr/share/fonts/truetype/beeshell/MesloLGS NF Bold.ttf
+34b2c7ea03d4522f17c030942240c6e6  usr/share/fonts/truetype/beeshell/MesloLGS NF Regular.ttf
+82b14c39582e8c3cc1242458cd1af51f  usr/share/icons/hicolor/scalable/apps/beeshell.svg

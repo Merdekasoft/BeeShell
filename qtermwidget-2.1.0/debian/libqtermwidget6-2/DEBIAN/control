@@ -1,0 +1,17 @@
+Package: libqtermwidget6-2
+Source: qtermwidget
+Version: 2.1.0-1+bee3
+Architecture: amd64
+Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
+Installed-Size: 611
+Depends: qtermwidget-data (= 2.1.0-1+bee3), libc6 (>= 2.38), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 13.1), libutf8proc3 (>= 2.9.0)
+Recommends: fonts-hack
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://github.com/lxqt/qtermwidget
+Description: Terminal emulator widget for Qt 6 (shared libraries)
+ QTermWidget is a Unicode-enabled, embeddable Qt widget that can be used as
+ built-in console or terminal emulation widget.
+ .
+ This package provides the shared libraries.

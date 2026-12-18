@@ -1,0 +1,8 @@
+/usr/bin/beeshell
+/usr/share/beeshell/bee-prompt.zsh
+/usr/share/beeshell/zshrc
+/usr/share/beeshell/palettes.conf
+/usr/share/applications/beeshell.desktop
+/usr/share/icons/hicolor/scalable/apps/beeshell.svg
+/usr/share/fonts/truetype/beeshell/MesloLGS NF Bold.ttf
+/usr/share/fonts/truetype/beeshell/MesloLGS NF Regular.ttf

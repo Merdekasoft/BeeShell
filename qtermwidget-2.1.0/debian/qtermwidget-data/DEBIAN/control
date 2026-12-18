@@ -1,0 +1,18 @@
+Package: qtermwidget-data
+Source: qtermwidget
+Version: 2.1.0-1+bee3
+Architecture: all
+Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
+Installed-Size: 234
+Conflicts: qtermwidget5-data
+Replaces: qtermwidget5-data
+Section: libs
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://github.com/lxqt/qtermwidget
+Description: Terminal emulator widget for Qt 6 (data files)
+ QTermWidget is a Unicode-enabled, embeddable Qt widget that can be used as
+ built-in console or terminal emulation widget.
+ .
+ This package provides data files like translations, keyboard layouts
+ and color schemes.

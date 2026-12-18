@@ -1,0 +1,14 @@
+Architecture: amd64
+Depends: zsh, fonts-powerline, fonts-noto-color-emoji, libqtermwidget6-2 (>= 2.1.0-1+bee3), libc6 (>= 2.34), libdbusmenu-lxqt0 (>= 0.1.0~), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.8.2), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libqtermwidget6-2 (>= 2.1.0), libstdc++6 (>= 5), libxcb1
+Description: BeeShell - Qt6 terminal dengan prompt powerline OpenCode
+ BeeShell - terminal emulator Qt6 + QTermWidget + zsh.
+ Prompt powerline dua baris dengan palet OpenCode dark, git, dan path berwarna.
+ Pilihan palet terminal tersedia di menu global dan tersimpan otomatis: OpenCode, Nord, Tokyo Night, GitHub.
+ Font MesloLGS NF disertakan untuk glyph powerline.
+Maintainer: lia
+Package: beeshell
+Priority: optional
+Section: utils
+Version: 1.0.3-2
+Installed-Size: 5573
+
