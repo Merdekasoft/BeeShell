@@ -1,7 +1,0 @@
-debian/tmp/usr/include
-debian/tmp/usr/lib/x86_64-linux-gnu/cmake/qtermwidget6/qtermwidget6-config-version.cmake
-debian/tmp/usr/lib/x86_64-linux-gnu/cmake/qtermwidget6/qtermwidget6-config.cmake
-debian/tmp/usr/lib/x86_64-linux-gnu/cmake/qtermwidget6/qtermwidget6-targets-relwithdebinfo.cmake
-debian/tmp/usr/lib/x86_64-linux-gnu/cmake/qtermwidget6/qtermwidget6-targets.cmake
-debian/tmp/usr/lib/x86_64-linux-gnu/libqtermwidget6.so
-debian/tmp/usr/lib/x86_64-linux-gnu/pkgconfig/qtermwidget6.pc

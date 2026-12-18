@@ -1,2 +1,0 @@
-/usr/bin/ar qc libbos-window-controls.a "CMakeFiles/bos-window-controls.dir/bos-window-controls_autogen/mocs_compilation.cpp.o" "CMakeFiles/bos-window-controls.dir/bos_window_controls.cpp.o" "CMakeFiles/bos-window-controls.dir/bos-window-controls_autogen/EWIEGA46WW/qrc_bos_resources.cpp.o"
-/usr/bin/ranlib libbos-window-controls.a
